@@ -19,6 +19,14 @@ The one most people know is [capcut-cli](https://github.com/renezander030/capcut
 | An agent that must wait for a yes | [agent-approval-gate](https://github.com/renezander030/agent-approval-gate) is the pattern: draft, validate, approve, dispatch, audit · [draftcat](https://github.com/renezander030/draftcat) runs it as a single Go binary |
 | An agent that has to know what is true today | [agentic-task-system](https://github.com/renezander030/agentic-task-system) gives it task and knowledge context with provenance, reviewed writes and undo · [graphiti-local](https://github.com/renezander030/graphiti-local) is a local temporal knowledge graph with read-only MCP retrieval |
 
+## Automating video?
+
+Most people find me through these. New tools in this line ship here first, **follow** to see them.
+
+- [capcut-cli](https://github.com/renezander030/capcut-cli) edits CapCut and JianYing projects from the command line or an AI agent, 1,400+ stars.
+- [blender-cli](https://github.com/renezander030/blender-cli) drives Blender headless: scaffold, build and render scenes from a script.
+- [awesome-video-automation](https://github.com/renezander030/awesome-video-automation) lists the tools for programmatic, scriptable and AI-driven video.
+
 ## Merged upstream
 
 - [GPT-5 and o-series vision support in Tencent's WeKnora](https://github.com/Tencent/WeKnora/pull/2614)
